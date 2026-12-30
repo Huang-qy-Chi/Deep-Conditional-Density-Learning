@@ -1,0 +1,212 @@
+{
+  "scope": "Two separate results: original conditional oracle/revised31, and the PDF 261229 stochastic proof L2–L3 through A3.20, with explicit literature and model inputs. No claim of a full proof of Theorem 3.1 from A1/A2.",
+  "modules": [
+    {
+      "id": "DCDL31",
+      "obligations": [
+        "LEM-31-MODEL-BERNSTEIN",
+        "THM-31-REVISED",
+        "LEM-31-GAP",
+        "LEM-31-LOG",
+        "LEM-31-CURVATURE",
+        "LEM-31-BERNSTEIN",
+        "LEM-31-OFFSET",
+        "LEM-31-MGF",
+        "LEM-31-SIGNS",
+        "LEM-31-NORMALIZE",
+        "LEM-31-RATIO",
+        "LEM-31-IDENTITY",
+        "LEM-31-INTEGRABLE",
+        "LEM-31-JBOUND",
+        "LEM-31-ENVELOPE",
+        "LEM-31-JOINT",
+        "LEM-31-CLIP",
+        "LEM-31-STRIPS",
+        "LEM-31-NET",
+        "THM-31-CONDITIONAL",
+        "THM-31-A320-CENTERED",
+        "THM-31-A320",
+        "LEM-31-DENSE",
+        "LEM-31-ENTROPY",
+        "LEM-31-L2",
+        "LEM-31-PDIM",
+        "THM-31-NETWORK",
+        "LEM-31-L3",
+        "LEM-31-A319",
+        "LEM-31-TAIL",
+        "LEM-31-PATH-COVER"
+      ]
+    }
+  ],
+  "statements": {
+    "LEM-31-MODEL-BERNSTEIN": {
+      "declaration": "DCDL31.model_bernstein",
+      "source": "DCDL31.lean",
+      "line": 24
+    },
+    "THM-31-REVISED": {
+      "declaration": "DCDL31.revised31",
+      "source": "DCDL31.lean",
+      "line": 47
+    },
+    "LEM-31-GAP": {
+      "declaration": "DCDL31.gap_bounds",
+      "source": "DCDL31/Core.lean",
+      "line": 57
+    },
+    "LEM-31-LOG": {
+      "declaration": "DCDL31.log_ratio_bound",
+      "source": "DCDL31/Core.lean",
+      "line": 88
+    },
+    "LEM-31-CURVATURE": {
+      "declaration": "DCDL31.population_curvature",
+      "source": "DCDL31/Core.lean",
+      "line": 117
+    },
+    "LEM-31-BERNSTEIN": {
+      "declaration": "DCDL31.population_bernstein",
+      "source": "DCDL31/Core.lean",
+      "line": 130
+    },
+    "LEM-31-OFFSET": {
+      "declaration": "DCDL31.offset_dominates",
+      "source": "DCDL31/Core.lean",
+      "line": 151
+    },
+    "LEM-31-MGF": {
+      "declaration": "DCDL31.pair_mgf",
+      "source": "DCDL31/Core.lean",
+      "line": 174
+    },
+    "LEM-31-SIGNS": {
+      "declaration": "DCDL31.signs_mgf",
+      "source": "DCDL31/Core.lean",
+      "line": 204
+    },
+    "LEM-31-NORMALIZE": {
+      "declaration": "DCDL31.Endpoint.normalized",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 69
+    },
+    "LEM-31-RATIO": {
+      "declaration": "DCDL31.Endpoint.ratio_normalized",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 78
+    },
+    "LEM-31-IDENTITY": {
+      "declaration": "DCDL31.Endpoint.risk_identity",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 90
+    },
+    "LEM-31-INTEGRABLE": {
+      "declaration": "DCDL31.Endpoint.Envelope.regular",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 175
+    },
+    "LEM-31-JBOUND": {
+      "declaration": "DCDL31.Endpoint.Envelope.J_bound",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 190
+    },
+    "LEM-31-ENVELOPE": {
+      "declaration": "DCDL31.Endpoint.excess_bound",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 216
+    },
+    "LEM-31-JOINT": {
+      "declaration": "DCDL31.Endpoint.joint_identities",
+      "source": "DCDL31/Endpoint.lean",
+      "line": 244
+    },
+    "LEM-31-CLIP": {
+      "declaration": "DCDL31.clip_error",
+      "source": "DCDL31/Bounds.lean",
+      "line": 16
+    },
+    "LEM-31-STRIPS": {
+      "declaration": "DCDL31.strip_approximation",
+      "source": "DCDL31/Bounds.lean",
+      "line": 33
+    },
+    "LEM-31-NET": {
+      "declaration": "DCDL31.finite_net_bound",
+      "source": "DCDL31/Bounds.lean",
+      "line": 85
+    },
+    "THM-31-CONDITIONAL": {
+      "declaration": "DCDL31.conditional_oracle",
+      "source": "DCDL31/Bounds.lean",
+      "line": 147
+    },
+    "THM-31-A320-CENTERED": {
+      "declaration": "DCDL31.Paper.A320_centered",
+      "source": "DCDL31/A320.lean",
+      "line": 26
+    },
+    "THM-31-A320": {
+      "declaration": "DCDL31.Paper.A320",
+      "source": "DCDL31/A320.lean",
+      "line": 94
+    },
+    "LEM-31-DENSE": {
+      "declaration": "DCDL31.Paper.dense_witness",
+      "source": "DCDL31/Dense.lean",
+      "line": 83
+    },
+    "LEM-31-ENTROPY": {
+      "declaration": "DCDL31.Paper.loss_entropy",
+      "source": "DCDL31/Entropy.lean",
+      "line": 94
+    },
+    "LEM-31-L2": {
+      "declaration": "DCDL31.Paper.L2",
+      "source": "DCDL31/Ghost.lean",
+      "line": 125
+    },
+    "LEM-31-PDIM": {
+      "declaration": "DCDL31.Paper.clip_pdim",
+      "source": "DCDL31/Network.lean",
+      "line": 27
+    },
+    "THM-31-NETWORK": {
+      "declaration": "DCDL31.Paper.network_A320",
+      "source": "DCDL31/Network.lean",
+      "line": 58
+    },
+    "LEM-31-L3": {
+      "declaration": "DCDL31.Paper.L3",
+      "source": "DCDL31/Relative.lean",
+      "line": 76
+    },
+    "LEM-31-A319": {
+      "declaration": "DCDL31.Paper.A319",
+      "source": "DCDL31/Swap.lean",
+      "line": 64
+    },
+    "LEM-31-TAIL": {
+      "declaration": "DCDL31.Paper.stochastic",
+      "source": "DCDL31/Tail.lean",
+      "line": 75
+    },
+    "LEM-31-PATH-COVER": {
+      "declaration": "DCDL31.Paper.transfer",
+      "source": "DCDL31/Transfer.lean",
+      "line": 55
+    }
+  },
+  "unproved_inputs": [
+    "JointLaw, residual envelopes, countable projected class, measurability, integrability of fitted offset and base loss, and pointwise density of the chosen countable subclass for the fitted functions.",
+    "Györfi et al. 2002 Thm 11.6 at relative threshold 1/2 (Gyorfi116).",
+    "Györfi et al. 2002 Thm 9.4 in the stated internal-cover form (Packing94).",
+    "Raw network pseudodimension and architecture bound including additive 2 (hraw, hBartlett), with C uniform over network sizes for a uniform rate.",
+    "Outside this stochastic proof: construct the actual A1/A2 model and network class, and prove the Jiao approximation input of L4."
+  ],
+  "legacy_revised31_inputs": [
+    "Empirical measurability, integrability and unbiasedness under the i.i.d. sample law",
+    "Independent-copy comparison and joint construction of a sample-dependent approximating net",
+    "Network loss entropy via the integral path, pseudo-dimension and finite packing bounds",
+    "Net-point exponential moment after averaging conditional sign bounds over the data",
+    "Existence and size of Jiao networks outside exceptional strips, including clipping and smoothness for the target class"
+  ]
+}

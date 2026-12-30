@@ -1,3 +1,5 @@
+**Lean verification of Theorem 3.1** — [Build instructions, proof guide and explicit assumptions](Lean/Theorem3.1/README.md)
+
 A likelihood-based deep conditional density learning method with an application to ITR. 
 
 Please see the article "Deep Conditional Distribution Learning: Non-asymptotic Theory, Inference, and an Application to Optimal Individualized Treatment Rules." 
